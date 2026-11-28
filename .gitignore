@@ -1,0 +1,51 @@
+# Vendored dependencies fetched by script/fetch_vendor.{sh,bat}
+# (glad and tinysoundfont are committed; see ext/dxruby_gl/vendor/README.md)
+ext/dxruby_gl/vendor/glfw-3.5.1/
+ext/dxruby_gl/vendor/linmath/
+ext/dxruby_gl/vendor/miniaudio-0.11.25/
+ext/dxruby_gl/vendor/stb-master/
+ext/dxruby_gl/vendor/nativefiledialog-extended-1.3.0/
+
+# Audio assets used by some tests/samples (not redistributable; see test/README.md)
+/resources/
+
+# CMake out-of-source build trees
+build/
+ext/dxruby_gl/build/
+ext/dxruby_gl/build_gem/
+
+# extconf.rb-generated Makefile at gem-install/dev time
+ext/dxruby_gl/Makefile
+ext/dxruby_gl/mkmf.log
+
+# RubyGems / Bundler
+*.gem
+Gemfile.lock
+/.bundle/
+
+# Native build outputs (written next to ext sources / lib by CMake/extconf)
+*.o
+*.dll
+*.dylib
+*.so
+*.bundle
+*.lib
+*.a
+*.obj
+*.exe
+*.pdb
+*.ilk
+*.exp
+
+# Generated API reference (rake rdoc)
+/rdoc/
+
+# Editor / local tool settings
+.vscode/
+.idea/
+.claude/
+.opencode/
+
+# OS files
+.DS_Store
+Thumbs.db

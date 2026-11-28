@@ -1,0 +1,8 @@
+README.md
+lib/dxruby.rb
+lib/dxruby_gl.rb
+lib/dxruby_gl
+doc/limitation.md
+doc/lazy_render.md
+doc/Shader.md
+doc/Shader_3A_3ACore.md

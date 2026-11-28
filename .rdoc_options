@@ -1,0 +1,8 @@
+---
+encoding: UTF-8
+charset: UTF-8
+main_page: README.md
+markup: rdoc
+title: dxruby_gl API リファレンス
+visibility: :public
+line_numbers: false
